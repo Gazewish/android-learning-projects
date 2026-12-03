@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 左侧分类菜单单项：选中亮白底+美团黄竖条+红点已选数量 -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/cat_root"
+    android:layout_width="match_parent"
+    android:layout_height="54dp"
+    android:background="@color/bg_category">
+
+    <!-- 左侧选中高亮指示条 -->
+    <View
+        android:id="@+id/view_cat_bar"
+        android:layout_width="3.5dp"
+        android:layout_height="20dp"
+        android:layout_gravity="center_vertical|start"
+        android:background="@drawable/bg_category_bar"
+        android:visibility="invisible" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:paddingStart="8dp"
+        android:paddingEnd="8dp">
+
+        <ImageView
+            android:id="@+id/iv_cat_icon"
+            android:layout_width="13dp"
+            android:layout_height="13dp"
+            android:layout_marginEnd="3dp"
+            android:contentDescription="@null"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/tv_cat_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:gravity="center"
+            android:maxLines="2"
+            android:textColor="@color/text_secondary"
+            android:textSize="12.5sp" />
+    </LinearLayout>
+
+    <!-- 当前分类已选件数角标 -->
+    <TextView
+        android:id="@+id/tv_cat_badge"
+        android:layout_width="wrap_content"
+        android:layout_height="15dp"
+        android:layout_gravity="top|end"
+        android:layout_marginTop="5dp"
+        android:layout_marginEnd="5dp"
+        android:background="@drawable/bg_category_badge"
+        android:gravity="center"
+        android:minWidth="15dp"
+        android:paddingStart="4dp"
+        android:paddingEnd="4dp"
+        android:textColor="@color/white"
+        android:textSize="9.5sp"
+        android:textStyle="bold"
+        android:visibility="gone" />
+</FrameLayout>

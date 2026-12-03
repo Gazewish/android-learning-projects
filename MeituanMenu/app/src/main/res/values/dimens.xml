@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="category_width">88dp</dimen>
+    <dimen name="dish_image_size">92dp</dimen>
+    <dimen name="cart_bar_height">54dp</dimen>
+    <dimen name="cart_icon_size">58dp</dimen>
+    <dimen name="page_padding">12dp</dimen>
+    <dimen name="card_radius">14dp</dimen>
+</resources>

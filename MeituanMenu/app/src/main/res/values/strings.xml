@@ -1,0 +1,43 @@
+<resources>
+    <string name="app_name">仿美团外卖</string>
+
+    <string name="shop_name">老张家黄焖鸡米饭（科技园店）</string>
+    <string name="shop_rating">4.8</string>
+    <string name="shop_meta">月售 9999+ · 约 30 分钟 · 距您 1.2km</string>
+    <string name="shop_delivery">起送 ¥15 · 配送 ¥2 · 美团专送</string>
+    <string name="shop_notice">公告：秘制酱汁每日现熬，鸡腿肉现点现做，下单即送卤蛋一枚～</string>
+    <string name="coupon_1">满30减5</string>
+    <string name="coupon_2">满50减12</string>
+    <string name="coupon_3">新客立减3</string>
+    <string name="coupon_4">领¥4券</string>
+
+    <string name="tab_order">点菜</string>
+    <string name="tab_review">评价</string>
+    <string name="tab_review_score">4.8</string>
+    <string name="tab_shop">商家</string>
+    <string name="tab_group">好友拼单</string>
+
+    <string name="cart_empty">未选购商品</string>
+    <string name="cart_delivery_fee">另需配送费 ¥2</string>
+    <string name="cart_min_price">¥15起送</string>
+    <string name="cart_diff_fmt">差¥%1$s起送</string>
+    <string name="cart_checkout">去结算</string>
+
+    <string name="desc_back">返回</string>
+    <string name="desc_search">搜索</string>
+    <string name="desc_fav">收藏</string>
+    <string name="desc_more">更多</string>
+    <string name="desc_cart">购物车</string>
+    <string name="desc_add">加入购物车</string>
+    <string name="desc_remove">减少</string>
+
+    <string name="toast_tab_only">本作业只展示「点菜」菜单界面</string>
+    <string name="toast_checkout">已提交订单，共 %1$d 件，合计 ¥%2$s（演示）</string>
+    <string name="toast_fav">已收藏该店铺</string>
+
+    <string name="dialog_exit_title">确定要离开吗？</string>
+    <string name="dialog_exit_msg_empty">还没挑到想吃的？再逛逛吧，\n热销榜里的黄焖鸡今天又卖爆了～</string>
+    <string name="dialog_exit_msg_cart">购物车还有 %1$d 件商品（¥%2$s）未结算，\n退出后心仪美食可能会被抢光哦～</string>
+    <string name="dialog_cancel">再逛逛</string>
+    <string name="dialog_confirm">确定退出</string>
+</resources>

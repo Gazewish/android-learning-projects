@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 自定义退出确认对话框布局：渐变黄顶部插画区 + 标题 + 提示内容 + 确定/取消按钮 -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/dialog_root"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_dialog"
+    android:clipToOutline="true"
+    android:elevation="12dp"
+    android:orientation="vertical">
+
+    <!-- 顶部美团黄渐变区 + 委屈小外卖袋插画 -->
+    <FrameLayout
+        android:id="@+id/dialog_header"
+        android:layout_width="match_parent"
+        android:layout_height="104dp"
+        android:background="@drawable/bg_dialog_header">
+
+        <ImageView
+            android:id="@+id/iv_dialog_icon"
+            android:layout_width="76dp"
+            android:layout_height="76dp"
+            android:layout_gravity="center"
+            android:background="@drawable/bg_dialog_icon_circle"
+            android:contentDescription="@null"
+            android:padding="12dp"
+            android:src="@drawable/ic_dialog_bag" />
+    </FrameLayout>
+
+    <!-- 内容区：标题 + 提示内容 + 确定与取消双按钮 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:paddingStart="22dp"
+        android:paddingTop="18dp"
+        android:paddingEnd="22dp"
+        android:paddingBottom="22dp">
+
+        <TextView
+            android:id="@+id/tv_dialog_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/dialog_exit_title"
+            android:textColor="@color/text_primary"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tv_dialog_message"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_dialog_hint"
+            android:gravity="center"
+            android:lineSpacingExtra="4dp"
+            android:paddingStart="14dp"
+            android:paddingTop="11dp"
+            android:paddingEnd="14dp"
+            android:paddingBottom="11dp"
+            android:text="@string/dialog_exit_msg_empty"
+            android:textColor="@color/text_secondary"
+            android:textSize="13.5sp" />
+
+        <!-- 底部等宽双按钮：取消（留下来再逛逛） + 确定（确认退出应用） -->
+        <LinearLayout
+            android:id="@+id/dialog_btn_row"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_dialog_cancel"
+                android:layout_width="0dp"
+                android:layout_height="44dp"
+                android:layout_weight="1"
+                android:insetTop="0dp"
+                android:insetBottom="0dp"
+                android:text="@string/dialog_cancel"
+                android:textColor="@color/text_primary"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                app:backgroundTint="@color/mt_yellow"
+                app:cornerRadius="22dp"
+                app:rippleColor="#33000000" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_dialog_confirm"
+                android:layout_width="0dp"
+                android:layout_height="44dp"
+                android:layout_marginStart="12dp"
+                android:layout_weight="1"
+                android:insetTop="0dp"
+                android:insetBottom="0dp"
+                android:text="@string/dialog_confirm"
+                android:textColor="@color/text_secondary"
+                android:textSize="14sp"
+                app:backgroundTint="@color/white"
+                app:cornerRadius="22dp"
+                app:rippleColor="#1A000000"
+                app:strokeColor="@color/stroke"
+                app:strokeWidth="1.2dp" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

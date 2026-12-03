@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- 美团品牌黄 -->
+    <color name="mt_yellow">#FFFFD100</color>
+    <color name="mt_yellow_light">#FFFFE14D</color>
+    <color name="mt_yellow_dark">#FFFFC300</color>
+    <color name="mt_yellow_soft">#FFFFF8D6</color>
+
+    <!-- 文字 -->
+    <color name="text_primary">#FF1F1F1F</color>
+    <color name="text_secondary">#FF666666</color>
+    <color name="text_tertiary">#FF999999</color>
+    <color name="text_hint">#FFBBBBBB</color>
+
+    <!-- 价格 / 优惠 -->
+    <color name="price_red">#FFFF4A26</color>
+    <color name="discount_red">#FFFF5339</color>
+    <color name="discount_red_soft">#FFFFF0ED</color>
+    <color name="badge_red">#FFFF3B30</color>
+    <color name="tag_orange">#FFFF8A00</color>
+    <color name="tag_orange_soft">#FFFFF4E5</color>
+    <color name="star_orange">#FFFF9F0A</color>
+
+    <!-- 背景 -->
+    <color name="bg_page">#FFF5F5F5</color>
+    <color name="bg_category">#FFF6F7F9</color>
+    <color name="divider">#FFF0F0F0</color>
+    <color name="stroke">#FFE5E5E5</color>
+
+    <!-- 底部购物车 -->
+    <color name="cart_bar">#FF2E2E30</color>
+    <color name="cart_bar_disabled_btn">#FF4A4A4D</color>
+    <color name="cart_icon_empty">#FF3D3D40</color>
+</resources>
