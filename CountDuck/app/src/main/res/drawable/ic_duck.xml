@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="88dp"
+    android:viewportWidth="96"
+    android:viewportHeight="88">
+
+    <!-- Water ripple -->
+    <path
+        android:strokeColor="#B3E5FC"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M12,72 Q42,80 86,72" />
+    <path
+        android:strokeColor="#81D4FA"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M24,78 Q54,84 82,78" />
+
+    <!-- Duck Body -->
+    <path
+        android:fillColor="#FFD600"
+        android:strokeColor="#8D6E00"
+        android:strokeWidth="2.5"
+        android:pathData="M24,50 C20,66 36,74 56,72 C72,70 78,56 72,44 C66,46 58,48 52,44 C44,40 30,40 24,50 Z" />
+    <!-- Duck Wing -->
+    <path
+        android:fillColor="#FFC400"
+        android:strokeColor="#8D6E00"
+        android:strokeWidth="2"
+        android:pathData="M36,52 C46,48 60,52 60,60 C56,66 40,66 36,58 Z" />
+    <!-- Duck Head -->
+    <path
+        android:fillColor="#FFD600"
+        android:strokeColor="#8D6E00"
+        android:strokeWidth="2.5"
+        android:pathData="M34,30 m-17,0 a17,16 0 1,0 34,0 a17,16 0 1,0 -34,0" />
+    <!-- Hair tuft -->
+    <path
+        android:fillColor="#FFD600"
+        android:strokeColor="#8D6E00"
+        android:strokeWidth="2"
+        android:pathData="M32,14 Q36,6 42,13 Q38,16 32,14 Z" />
+    <!-- Duck Beak -->
+    <path
+        android:fillColor="#FF6D00"
+        android:strokeColor="#8D4E00"
+        android:strokeWidth="2"
+        android:pathData="M18,32 C8,32 6,38 14,42 C20,44 26,40 24,35 Z" />
+    <!-- Duck Eyes -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M25,28 m-2.8,0 a2.8,2.8 0 1,0 5.6,0 a2.8,2.8 0 1,0 -5.6,0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,27 m-1,0 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0" />
+    <path
+        android:fillColor="#212121"
+        android:pathData="M38,29 m-2.8,0 a2.8,2.8 0 1,0 5.6,0 a2.8,2.8 0 1,0 -5.6,0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M37,28 m-1,0 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0" />
+    <!-- Rosy cheek -->
+    <path
+        android:fillColor="#FFAB91"
+        android:pathData="M43,35 m-3.5,0 a3.5,2.2 0 1,0 7,0 a3.5,2.2 0 1,0 -7,0" />
+</vector>

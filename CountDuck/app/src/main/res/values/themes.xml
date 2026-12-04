@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.CountDuck" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">#EA580C</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

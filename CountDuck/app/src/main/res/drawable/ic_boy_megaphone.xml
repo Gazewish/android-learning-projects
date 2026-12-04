@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="180dp"
+    android:height="140dp"
+    android:viewportWidth="180"
+    android:viewportHeight="140">
+
+    <!-- Megaphone outer rim -->
+    <path
+        android:fillColor="#E65100"
+        android:strokeColor="#3E2723"
+        android:strokeWidth="2.5"
+        android:pathData="M24,18 C12,24 8,54 14,76 C20,94 34,98 44,86 C52,74 52,32 38,18 C34,14 28,15 24,18 Z" />
+    <!-- Megaphone cone -->
+    <path
+        android:fillColor="#FB8C00"
+        android:strokeColor="#3E2723"
+        android:strokeWidth="2.5"
+        android:pathData="M36,20 L102,52 L98,74 L38,88 C48,72 48,34 36,20 Z" />
+    <!-- Megaphone inner oval -->
+    <path
+        android:fillColor="#FFE0B2"
+        android:strokeColor="#3E2723"
+        android:strokeWidth="2"
+        android:pathData="M27,54 m-10,0 a10,27 0 1,0 20,0 a10,27 0 1,0 -20,0" />
+    <!-- Megaphone handle -->
+    <path
+        android:fillColor="#8D6E63"
+        android:strokeColor="#3E2723"
+        android:strokeWidth="2"
+        android:pathData="M78,76 L88,76 L85,96 L75,96 Z" />
+
+    <!-- Boy Hair -->
+    <path
+        android:fillColor="#37474F"
+        android:strokeColor="#263238"
+        android:strokeWidth="2"
+        android:pathData="M100,48 C96,24 128,16 148,26 C164,34 166,56 156,70 C142,64 114,54 100,48 Z" />
+    <!-- Boy Face -->
+    <path
+        android:fillColor="#FFCCBC"
+        android:strokeColor="#3E2723"
+        android:strokeWidth="2"
+        android:pathData="M100,48 C98,68 112,84 134,82 C152,80 158,64 152,50 C138,44 116,44 100,48 Z" />
+    <!-- Eyes -->
+    <path
+        android:fillColor="#263238"
+        android:pathData="M114,58 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0" />
+    <path
+        android:fillColor="#263238"
+        android:pathData="M134,60 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0" />
+    <!-- Open shouting mouth -->
+    <path
+        android:fillColor="#E57373"
+        android:strokeColor="#3E2723"
+        android:strokeWidth="1.5"
+        android:pathData="M118,70 m-5,0 a5,6 0 1,0 10,0 a5,6 0 1,0 -10,0" />
+    <!-- Shirt -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#3E2723"
+        android:strokeWidth="2"
+        android:pathData="M110,82 L138,82 L142,108 L108,108 Z" />
+    <!-- Shirt green stripes -->
+    <path
+        android:fillColor="#8BC34A"
+        android:pathData="M110,90 L139,90 L140,95 L109,95 Z" />
+    <path
+        android:fillColor="#8BC34A"
+        android:pathData="M109,100 L141,100 L141,105 L108,105 Z" />
+    <!-- Shorts -->
+    <path
+        android:fillColor="#7CB342"
+        android:strokeColor="#3E2723"
+        android:strokeWidth="2"
+        android:pathData="M108,108 L142,108 L142,122 L127,122 L125,116 L123,122 L108,122 Z" />
+    <!-- Legs -->
+    <path
+        android:fillColor="#FFCCBC"
+        android:strokeColor="#3E2723"
+        android:strokeWidth="2"
+        android:pathData="M112,122 L120,122 L120,134 L112,134 Z" />
+    <path
+        android:fillColor="#FFCCBC"
+        android:strokeColor="#3E2723"
+        android:strokeWidth="2"
+        android:pathData="M130,122 L138,122 L138,134 L130,134 Z" />
+    <!-- Left Arm holding handle -->
+    <path
+        android:fillColor="#FFCCBC"
+        android:strokeColor="#3E2723"
+        android:strokeWidth="2"
+        android:pathData="M110,86 L84,84 L84,92 L110,94 Z" />
+    <!-- Right Arm -->
+    <path
+        android:fillColor="#FFCCBC"
+        android:strokeColor="#3E2723"
+        android:strokeWidth="2"
+        android:pathData="M138,88 L158,98 L154,105 L136,96 Z" />
+</vector>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="360dp"
+    android:height="340dp"
+    android:viewportWidth="360"
+    android:viewportHeight="340">
+    <!-- Back darker foliage -->
+    <path
+        android:fillColor="#2E8B0C"
+        android:pathData="M360,30 C325,35 315,75 322,115 C288,125 278,170 288,200 C248,200 222,235 225,270 C190,265 162,295 165,340 L360,340 Z" />
+    <!-- Front bright green bushes -->
+    <path
+        android:fillColor="#1E7A08"
+        android:pathData="M360,90 C338,105 335,140 340,165 C308,175 300,210 310,235 C270,235 248,270 250,300 C215,295 190,315 188,340 L360,340 Z" />
+    <!-- Deepest shadow leaf cluster -->
+    <path
+        android:fillColor="#145A05"
+        android:pathData="M360,175 C325,185 315,220 322,248 C288,255 270,295 274,340 L360,340 Z" />
+</vector>

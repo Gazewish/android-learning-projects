@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="360dp"
+    android:height="640dp"
+    android:viewportWidth="360"
+    android:viewportHeight="640">
+    <!-- Base light pastel green -->
+    <path
+        android:fillColor="#D9F4B4"
+        android:pathData="M0,0h360v640h-360z" />
+    <!-- Subtle decorative leaves / clover shapes -->
+    <path
+        android:fillColor="#CBEBA2"
+        android:pathData="M45,70 m-28,0 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0" />
+    <path
+        android:fillColor="#CBEBA2"
+        android:pathData="M295,95 m-34,0 a34,34 0 1,0 68,0 a34,34 0 1,0 -68,0" />
+    <path
+        android:fillColor="#CBEBA2"
+        android:pathData="M180,195 m-32,0 a32,32 0 1,0 64,0 a32,32 0 1,0 -64,0" />
+    <path
+        android:fillColor="#CBEBA2"
+        android:pathData="M65,310 m-38,0 a38,38 0 1,0 76,0 a38,38 0 1,0 -76,0" />
+    <path
+        android:fillColor="#CBEBA2"
+        android:pathData="M280,350 m-36,0 a36,36 0 1,0 72,0 a36,36 0 1,0 -72,0" />
+    <path
+        android:fillColor="#CBEBA2"
+        android:pathData="M125,470 m-40,0 a40,40 0 1,0 80,0 a40,40 0 1,0 -80,0" />
+    <path
+        android:fillColor="#CBEBA2"
+        android:pathData="M45,565 m-30,0 a30,30 0 1,0 60,0 a30,30 0 1,0 -60,0" />
+</vector>

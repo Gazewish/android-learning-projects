@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.ContentObserverDB" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">#16803C</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="android:statusBarColor">#F3F8F5</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

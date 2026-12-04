@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="210dp"
+    android:viewportWidth="240"
+    android:viewportHeight="210">
+
+    <!-- Cape / Coat -->
+    <path
+        android:fillColor="#8D5524"
+        android:strokeColor="#3E2723"
+        android:strokeWidth="3"
+        android:pathData="M120,130 C165,120 205,150 225,208 L95,208 C102,175 110,148 120,130 Z" />
+    <!-- Collar -->
+    <path
+        android:fillColor="#A1662F"
+        android:strokeColor="#3E2723"
+        android:strokeWidth="2.5"
+        android:pathData="M118,128 L168,140 L155,160 L112,145 Z" />
+    <!-- Extended hand right -->
+    <path
+        android:fillColor="#FFCC80"
+        android:strokeColor="#3E2723"
+        android:strokeWidth="2.5"
+        android:pathData="M185,152 L222,140 L226,150 L205,158 L228,164 L224,173 L198,170 L218,182 L211,189 L182,172 Z" />
+
+    <!-- Face -->
+    <path
+        android:fillColor="#FFCC80"
+        android:strokeColor="#3E2723"
+        android:strokeWidth="3"
+        android:pathData="M105,82 C105,60 155,60 155,95 C155,125 130,138 112,130 C98,124 98,100 105,82 Z" />
+    <!-- Blond hair -->
+    <path
+        android:fillColor="#FFD54F"
+        android:strokeColor="#3E2723"
+        android:strokeWidth="2.5"
+        android:pathData="M106,82 C112,68 135,66 150,76 C142,84 126,84 114,90 Z" />
+    <!-- Eye -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#3E2723"
+        android:strokeWidth="2"
+        android:pathData="M116,96 m-8,0 a8,9 0 1,0 16,0 a8,9 0 1,0 -16,0" />
+    <path
+        android:fillColor="#1E88E5"
+        android:pathData="M114,96 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+    <path
+        android:fillColor="#111111"
+        android:pathData="M113,96 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0" />
+    <!-- Smile -->
+    <path
+        android:strokeColor="#3E2723"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M112,116 Q124,122 134,114" />
+
+    <!-- Deerstalker Hat -->
+    <path
+        android:fillColor="#8D5524"
+        android:strokeColor="#3E2723"
+        android:strokeWidth="3"
+        android:pathData="M95,72 C105,36 165,36 176,74 C150,78 122,78 95,72 Z" />
+    <!-- Hat front visor -->
+    <path
+        android:fillColor="#6D4C41"
+        android:strokeColor="#3E2723"
+        android:strokeWidth="2.5"
+        android:pathData="M82,76 C95,68 118,68 124,78 C108,82 92,82 82,76 Z" />
+    <!-- Hat back visor -->
+    <path
+        android:fillColor="#6D4C41"
+        android:strokeColor="#3E2723"
+        android:strokeWidth="2.5"
+        android:pathData="M168,68 C182,66 192,72 194,80 C182,82 172,78 168,68 Z" />
+    <!-- Hat top ribbon -->
+    <path
+        android:fillColor="#5D4037"
+        android:pathData="M132,36 L142,36 L138,48 L134,48 Z" />
+
+    <!-- Magnifying Glass Handle -->
+    <path
+        android:fillColor="#4E342E"
+        android:strokeColor="#212121"
+        android:strokeWidth="2.5"
+        android:pathData="M72,126 L88,168 L76,174 L60,130 Z" />
+    <!-- Magnifying Glass Rim -->
+    <path
+        android:fillColor="#B0BEC5"
+        android:strokeColor="#37474F"
+        android:strokeWidth="4"
+        android:pathData="M62,92 m-34,0 a34,34 0 1,0 68,0 a34,34 0 1,0 -68,0" />
+    <!-- Magnifying Glass Lens -->
+    <path
+        android:fillColor="#E1F5FE"
+        android:pathData="M62,92 m-26,0 a26,26 0 1,0 52,0 a26,26 0 1,0 -52,0" />
+    <!-- Lens highlight -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48,78 C54,70 66,68 74,74 C66,76 56,82 50,90 Z" />
+    <!-- Hand holding magnifying glass -->
+    <path
+        android:fillColor="#FFCC80"
+        android:strokeColor="#3E2723"
+        android:strokeWidth="2.5"
+        android:pathData="M74,142 C84,136 96,144 92,158 C88,166 74,164 70,154 Z" />
+</vector>
