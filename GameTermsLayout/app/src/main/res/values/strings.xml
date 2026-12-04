@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GameTermsLayout</string>
+
+    <!-- 顶部信息 -->
+    <string name="game_name">星际冒险</string>
+    <string name="game_slogan">SPACE ADVENTURE · STARLIGHT EDITION</string>
+    <string name="game_version">v2.0</string>
+    <string name="game_age_rating">适龄 12+</string>
+    <string name="game_status_online">曲率引擎在线 · 国服星区</string>
+    <string name="game_logo_desc">游戏图标</string>
+
+    <!-- 条款卡片 -->
+    <string name="terms_title">游戏用户服务协议</string>
+    <string name="terms_count">共 14 条</string>
+    <string name="terms_progress_fmt">阅读进度 %1$d%%</string>
+    <string name="terms_read_done">✓ 已读完 14 条</string>
+    <string name="terms_intro">尊敬的舰长，欢迎登舰《星际冒险》。在启动曲率引擎前，请完整浏览以下 14 项用户服务条款，标注「重点」的条目与账号及充值安全密切相关。</string>
+    <string name="terms_end_marker">—— 已抵达协议末尾 · 共 14 条 ——</string>
+    <string name="terms_hint_scroll">向下滑动阅读至末尾后解锁勾选</string>
+    <string name="terms_hint_unlocked">✓ 已阅读全部条款，请勾选下方确认同意</string>
+    <string name="terms_jump_bottom">直达底部 ↓</string>
+    <string name="terms_key_tag">重点</string>
+
+    <!-- 底部操作区 -->
+    <string name="agree_text">我已阅读并同意《游戏用户服务协议》</string>
+    <string name="view_full_terms">查看协议要点弹窗 ▸</string>
+    <string name="privacy_note">数据加密保护</string>
+    <string name="start_game">开始游戏</string>
+    <string name="exit_game">退出游戏</string>
+    <string name="about_us">关于我们</string>
+
+    <!-- 弹窗与轻提示 -->
+    <string name="toast_logo">星际引擎自检完成 · 舰船状态 100%</string>
+    <string name="toast_scroll_first">请先滑至协议末尾（或点击「直达底部」）后再勾选同意</string>
+    <string name="toast_need_agree">请先阅读并勾选《游戏用户服务协议》</string>
+
+    <string name="dialog_start_title">曲率引擎已就绪</string>
+    <string name="dialog_start_msg">协议校验通过！星图坐标已同步至《星际冒险 v2.0》主星区，祝舰长星海航行愉快。</string>
+    <string name="dialog_start_ok">进入星海</string>
+
+    <string name="dialog_terms_title">《游戏用户服务协议》核心要点</string>
+    <string name="dialog_terms_msg">• 生效范围：仅限个人娱乐使用，禁止商业用途与账号交易（第 1、6 条）\n• 未成年人保护：须在监护人陪同下游戏，每日不超 1 小时（第 2 条）\n• 公平竞技：严禁外挂、脚本及修改器，违者限时或永久封禁（第 3、5 条）\n• 资产安全：虚拟道具不可兑现，请务必通过官方渠道充值（第 6、13 条）\n• 生效时间：自用户完整阅读并勾选同意之日起生效（第 14 条）</string>
+    <string name="dialog_terms_close">我知道了</string>
+    <string name="dialog_terms_agree">同意并勾选</string>
+
+    <string name="dialog_about_title">关于《星际冒险》</string>
+    <string name="dialog_about_msg">版本：v2.0 深空星光版\n课程：移动应用开发 · 实验一（常见布局）\n架构：LinearLayout 权重嵌套 + ScrollView 进度校验\n开发团队：24计科3 DemoUser（[REDACTED_ID]）\n反馈邮箱：support@space-adventure.edu</string>
+
+    <string name="dialog_exit_title">确认退出星际冒险？</string>
+    <string name="dialog_exit_msg">退出后将关闭当前协议确认界面，下次进入需重新确认服务条款。</string>
+    <string name="dialog_exit_confirm">确认退出</string>
+    <string name="dialog_cancel">取消</string>
+</resources>

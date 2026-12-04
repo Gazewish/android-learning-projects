@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 卡片底栏：已读完绿光提示条 -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="#2210B981" />
+    <corners
+        android:bottomLeftRadius="21dp"
+        android:bottomRightRadius="21dp" />
+</shape>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- 深空暗黑科幻主题 -->
+    <style name="Base.Theme.GameTermsLayout" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/neon_cyan</item>
+        <item name="colorOnPrimary">@color/bg_screen</item>
+        <item name="colorSecondary">@color/accent</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="android:windowBackground">@color/bg_screen</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">false</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.GameTerms.AlertDialog</item>
+    </style>
+
+    <style name="Theme.GameTermsLayout" parent="Base.Theme.GameTermsLayout" />
+
+    <style name="ThemeOverlay.GameTerms.AlertDialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="colorSurface">@color/surface_elevated</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+        <item name="colorPrimary">@color/neon_cyan</item>
+        <item name="alertDialogStyle">@style/Widget.GameTerms.AlertDialog</item>
+    </style>
+
+    <style name="Widget.GameTerms.AlertDialog" parent="MaterialAlertDialog.Material3">
+        <item name="backgroundInsetStart">20dp</item>
+        <item name="backgroundInsetEnd">20dp</item>
+    </style>
+</resources>

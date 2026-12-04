@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 勾选容器：已勾选翡翠绿光描边 -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="#1E10B981" />
+    <stroke
+        android:width="1.3dp"
+        android:color="@color/neon_emerald" />
+    <corners android:radius="14dp" />
+</shape>

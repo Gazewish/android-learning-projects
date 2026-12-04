@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">NewsFeedPage</string>
+    <string name="app_logo">仿今日头条</string>
+    <string name="search_hint">搜索你想搜的</string>
+    <string name="search_desc">搜索</string>
+
+    <string name="tab_recommend">推荐</string>
+    <string name="tab_video">视频</string>
+    <string name="tab_image">图文</string>
+    <string name="tab_hot">热点</string>
+    <string name="tab_ent">娱乐</string>
+
+    <string name="avatar_text">央</string>
+    <string name="follow_name">央视新闻</string>
+    <string name="follow_desc">1.2 亿人关注 · 官方账号</string>
+    <string name="follow_off">+ 关注</string>
+    <string name="follow_on">已关注</string>
+
+    <string name="hot_title">头条热榜</string>
+    <string name="hot_refresh">换一换</string>
+
+    <string name="thumb_desc">新闻配图</string>
+    <string name="video_desc">视频</string>
+    <string name="back_to_top">回到顶部</string>
+    <string name="empty_feed">该频道暂时没有内容，换个频道看看</string>
+
+    <string name="nav_home">首页</string>
+    <string name="nav_video">视频</string>
+    <string name="nav_mall">商城</string>
+    <string name="nav_mine">我的</string>
+    <string name="toast_nav">「%1$s」页面还在开发中</string>
+
+    <string name="toast_followed">已关注央视新闻</string>
+    <string name="toast_unfollowed">已取消关注</string>
+    <string name="back">返回</string>
+    <string name="share">分享</string>
+    <string name="star">收藏</string>
+    <string name="write_comment">写评论…</string>
+    <string name="detail_editor">责任编辑：今日头条编辑部</string>
+    <string name="detail_para_2">据%1$s消息，相关内容已经引发广泛讨论。不少读者在评论区留言，认为这一话题与日常生活关系密切，也期待后续有更完整的说明。</string>
+    <string name="detail_para_3">业内人士提醒，面对网络上流传的各种说法，应注意甄别信息来源，以权威渠道发布的内容为准。本文也将继续关注事件进展。</string>
+    <string name="detail_para_4">如果你也有类似的经历或不同的看法，欢迎在评论区留言交流。</string>
+    <string name="toast_comment">评论功能开发中</string>
+    <string name="toast_star">已加入收藏</string>
+    <string name="toast_share">分享面板开发中</string>
+    <string name="toast_video_play">视频播放功能开发中</string>
+</resources>

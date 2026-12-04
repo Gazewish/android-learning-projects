@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- 深空暗黑基础色 -->
+    <color name="bg_screen">#FF070B1A</color>
+    <color name="bg_space_top">#FF0D1535</color>
+    <color name="bg_space_mid">#FF070B1A</color>
+    <color name="bg_space_bottom">#FF040712</color>
+
+    <!-- 玻璃拟态暗色卡片 -->
+    <color name="surface">#FF111936</color>
+    <color name="surface_elevated">#FF172247</color>
+    <color name="surface_clause">#88182348</color>
+    <color name="surface_clause_key">#24F59E0B</color>
+    <color name="stroke">#FF253463</color>
+    <color name="stroke_subtle">#FF1C274D</color>
+
+    <!-- 文字层次 -->
+    <color name="text_primary">#FFF1F5FF</color>
+    <color name="text_secondary">#FFA8B6D8</color>
+    <color name="text_tertiary">#FF6C7CA6</color>
+
+    <!-- 霓虹主题色 -->
+    <color name="accent">#FF6C63FF</color>
+    <color name="accent_dark">#FF4F46E5</color>
+    <color name="accent_soft">#266C63FF</color>
+
+    <color name="neon_cyan">#FF38BDF8</color>
+    <color name="neon_cyan_bright">#FF7DD3FC</color>
+    <color name="neon_cyan_soft">#2438BDF8</color>
+    <color name="neon_cyan_border">#5538BDF8</color>
+
+    <color name="neon_emerald">#FF10B981</color>
+    <color name="neon_emerald_bright">#FF34D399</color>
+    <color name="neon_emerald_soft">#2610B981</color>
+    <color name="neon_emerald_border">#7710B981</color>
+
+    <color name="neon_amber">#FFF59E0B</color>
+    <color name="neon_amber_bright">#FFFBBF24</color>
+    <color name="neon_amber_soft">#29F59E0B</color>
+    <color name="neon_amber_border">#66F59E0B</color>
+
+    <!-- 顶部星云渐变 -->
+    <color name="header_start">#FF141E4B</color>
+    <color name="header_mid">#FF241E66</color>
+    <color name="header_end">#FF0F2D59</color>
+
+    <!-- 游戏徽章渐变 -->
+    <color name="logo_green">#FF22D3EE</color>
+    <color name="logo_green_dark">#FF10B981</color>
+
+    <!-- 开始游戏按钮状态色 -->
+    <color name="btn_start_enabled">#FF0EA571</color>
+    <color name="btn_start_disabled">#FF1B2444</color>
+    <color name="btn_start_text_disabled">#FF607099</color>
+</resources>

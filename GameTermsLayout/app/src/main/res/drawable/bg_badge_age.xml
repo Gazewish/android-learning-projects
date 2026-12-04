@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 适龄提示琥珀胶囊 -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="@color/neon_amber_soft" />
+    <stroke
+        android:width="1dp"
+        android:color="@color/neon_amber_border" />
+    <corners android:radius="100dp" />
+</shape>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 深空复选框勾选色：未勾选青灰描边，勾选后点亮翡翠绿 -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:color="@color/text_tertiary"
+        android:state_checked="false" />
+    <item android:color="@color/neon_emerald" />
+</selector>

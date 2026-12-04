@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 开始游戏按钮背景：未勾选协议时为浅灰，勾选后可点击为绿色 -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:color="@color/btn_start_disabled"
+        android:state_enabled="false" />
+    <item android:color="@color/btn_start_enabled" />
+</selector>
