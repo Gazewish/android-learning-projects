@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 墨色文字：对应前端 CSS 变量 ink 系列 -->
+    <color name="ink">#151A2D</color>
+    <color name="ink_2">#5A6480</color>
+    <color name="ink_3">#69738C</color>
+
+    <!-- 纸面与分隔线 -->
+    <color name="paper">#FFFFFF</color>
+    <color name="canvas">#ECEFF7</color>
+    <color name="rule">#E3E7F2</color>
+    <color name="rule_soft">#F0F2F9</color>
+    <color name="rule_strong">#A9B2CC</color>
+
+    <!-- 主色：低饱和靛蓝 -->
+    <color name="brand">#4053B5</color>
+    <color name="brand_deep">#2C3A8C</color>
+    <color name="brand_soft">#E9EDFB</color>
+    <color name="brand_tint">#F5F7FD</color>
+
+    <!-- 语义色 -->
+    <color name="ok">#10B981</color>
+    <color name="bad">#EF4444</color>
+    <color name="warn">#F59E0B</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

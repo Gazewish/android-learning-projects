@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">整数加法</string>
+
+    <!-- 标题区 -->
+    <string name="screen_title">整数加法</string>
+    <string name="screen_subtitle">输入两个整数，点击「相加」查看结果</string>
+
+    <!-- 结果区 -->
+    <string name="result_label">计算结果</string>
+    <string name="result_placeholder">0</string>
+    <string name="expression_placeholder">等待输入</string>
+
+    <!-- 输入区 -->
+    <string name="label_num1">加数 A</string>
+    <string name="label_num2">加数 B</string>
+    <string name="hint_num1">整数</string>
+    <string name="hint_num2">整数</string>
+    <string name="label_plus">+</string>
+
+    <!-- 按钮 -->
+    <string name="action_add">相　加</string>
+    <string name="action_clear">清空</string>
+
+    <!-- 提示 -->
+    <string name="tip_footer">支持负数，按键盘「完成」键同样可以计算</string>
+
+    <!-- 错误提示 -->
+    <string name="error_empty">请输入数字</string>
+    <string name="error_invalid">请输入合法的整数</string>
+    <string name="error_overflow">结果超出 int 取值范围</string>
+</resources>

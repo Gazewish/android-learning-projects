@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    计算器 —— 配色（浅色主题）
+    整体为纯白背景 + 中性深灰文字，数字键浅灰、运算符键浅粉、等号键橙红，
+    与参考界面保持一致。
+-->
+<resources>
+    <!-- 页面与卡片 -->
+    <color name="calc_screen">#FFFFFFFF</color>
+    <color name="calc_surface">#FFFFFFFF</color>
+
+    <!-- 文字 -->
+    <color name="calc_text">#2B2B2B</color>
+    <color name="calc_text_secondary">#B8B8B8</color>
+    <color name="calc_text_hint">#C9C9C9</color>
+
+    <!-- 按键：数字键（浅灰）、功能键（浅灰）、运算符键（浅粉） -->
+    <color name="key_gray">#F4F4F4</color>
+    <color name="key_gray_pressed">#E2E2E2</color>
+    <color name="key_pink">#FDEDEC</color>
+    <color name="key_pink_pressed">#F9D7D4</color>
+
+    <!-- 强调色（等号键、运算符文字） -->
+    <color name="calc_accent">#FF5B4A</color>
+    <color name="calc_accent_pressed">#E24A3A</color>
+
+    <!-- 分隔线 / 错误态 -->
+    <color name="calc_stroke">#F0F0F0</color>
+    <color name="calc_error">#FF5B4A</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">计算器</string>
+
+    <!-- 顶部标签 -->
+    <string name="tab_calc">计算</string>
+    <string name="tab_rate">汇率</string>
+
+    <!-- 标题栏图标描述 -->
+    <string name="desc_history">历史记录</string>
+    <string name="desc_keyboard">收起键盘</string>
+    <string name="desc_settings">设置</string>
+
+    <!-- 结果区 -->
+    <string name="result_placeholder">0</string>
+    <string name="expression_placeholder"></string>
+    <string name="error_divide_by_zero">除数不能为 0</string>
+    <string name="error_overflow">结果超出范围</string>
+    <string name="error_too_long">数字太长了</string>
+
+    <!-- 按键文案 -->
+    <string name="key_mc">mc</string>
+    <string name="key_m_plus">m+</string>
+    <string name="key_m_minus">m−</string>
+    <string name="key_mr">mr</string>
+    <string name="key_ac">AC</string>
+    <string name="key_backspace">⌫</string>
+    <string name="key_sign">+/−</string>
+    <string name="key_divide">÷</string>
+    <string name="key_multiply">×</string>
+    <string name="key_minus">−</string>
+    <string name="key_plus">+</string>
+    <string name="key_equals">=</string>
+    <string name="key_percent">%</string>
+    <string name="key_dot">.</string>
+    <string name="key_0">0</string>
+    <string name="key_1">1</string>
+    <string name="key_2">2</string>
+    <string name="key_3">3</string>
+    <string name="key_4">4</string>
+    <string name="key_5">5</string>
+    <string name="key_6">6</string>
+    <string name="key_7">7</string>
+    <string name="key_8">8</string>
+    <string name="key_9">9</string>
+</resources>

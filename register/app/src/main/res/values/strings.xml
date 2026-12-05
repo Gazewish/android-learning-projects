@@ -1,0 +1,60 @@
+<resources>
+    <string name="app_name">刷题系统</string>
+
+    <!-- 登录页 -->
+    <string name="login_title">欢迎回来</string>
+    <string name="login_subtitle">请输入你的账号信息</string>
+    <string name="login_account">账号</string>
+    <string name="login_account_hint">手机号 / 邮箱 / 用户名</string>
+    <string name="login_password">密码</string>
+    <string name="login_password_hint">至少 6 位</string>
+    <string name="login_remember">记住登录状态</string>
+    <string name="login_forgot">忘记密码？</string>
+    <string name="login_submit">登 录</string>
+    <string name="login_submitting">登录中…</string>
+    <string name="login_no_account">还没有账号？</string>
+    <string name="login_go_register">立即注册</string>
+
+    <!-- 登录方式 -->
+    <string name="method_phone">手机号</string>
+    <string name="method_email">邮箱</string>
+    <string name="method_qq">QQ</string>
+    <string name="account_label_phone">手机号</string>
+    <string name="account_hint_phone">请输入手机号</string>
+    <string name="account_label_email">邮箱</string>
+    <string name="account_hint_email">请输入邮箱地址</string>
+    <string name="account_label_qq">QQ 号</string>
+    <string name="account_hint_qq">请输入 QQ 号</string>
+
+    <!-- 注册页 -->
+    <string name="register_back">返回登录</string>
+    <string name="register_title">创建账号</string>
+    <string name="register_subtitle">填写下面的信息就可以开始</string>
+    <string name="register_agree_prefix">我已阅读并同意</string>
+    <string name="register_agree_user">用户协议</string>
+    <string name="register_agree_and">和</string>
+    <string name="register_agree_privacy">隐私政策</string>
+    <string name="register_submit">注 册</string>
+    <string name="register_submitting">注册中…</string>
+    <string name="register_has_account">已有账号？</string>
+    <string name="register_go_login">立即登录</string>
+    <string name="register_need_agree">请先阅读并同意用户协议</string>
+
+    <!-- 校验提示 -->
+    <string name="error_account_empty">请输入账号</string>
+    <string name="error_account_length">账号长度需为 3~50 个字符</string>
+    <string name="error_password_short">密码至少 6 位</string>
+    <string name="error_password_long">密码不能超过 32 位</string>
+
+    <!-- 密码强度 -->
+    <string name="strength_prefix">强度：</string>
+    <string name="strength_low">低</string>
+    <string name="strength_mid">中</string>
+    <string name="strength_high">高</string>
+
+    <!-- 首页 -->
+    <string name="home_title">已登录</string>
+    <string name="home_hint">账号信息来自后端 /api/auth/login 返回的 Token。</string>
+    <string name="home_logout">退出登录</string>
+    <string name="home_account_label">当前账号</string>
+</resources>

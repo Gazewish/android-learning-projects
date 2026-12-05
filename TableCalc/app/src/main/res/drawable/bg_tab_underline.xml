@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 「计算 / 汇率」标题下方的红色短下划线 -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:gravity="bottom|start">
+        <shape android:shape="rectangle">
+            <corners android:radius="2dp" />
+            <size
+                android:width="26dp"
+                android:height="3dp" />
+            <solid android:color="@color/calc_accent" />
+        </shape>
+    </item>
+</layer-list>

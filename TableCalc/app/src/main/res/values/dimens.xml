@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    计算器 —— 尺寸与文字大小
+    键盘为 4 列圆键（3 列数字 + 1 列运算符）。
+-->
+<resources>
+    <!-- 页面左右留白 -->
+    <dimen name="page_padding">20dp</dimen>
+
+    <!-- 键盘区域左右留白（比页面留白略小，让按键更饱满） -->
+    <dimen name="keypad_padding">14dp</dimen>
+
+    <!-- 圆键之间的间距 -->
+    <dimen name="key_margin">7dp</dimen>
+
+    <!--
+        圆键的最小边长。TableRow 会按此值为每一列计算宽度，
+        再由 stretchColumns 把剩余宽度平分给 4 列，使按键在常见屏幕上都接近正圆。
+    -->
+    <dimen name="key_min_size">52dp</dimen>
+
+    <!-- 按键文字 -->
+    <dimen name="key_text_size">22sp</dimen>
+    <dimen name="key_text_size_small">20sp</dimen>
+
+    <!-- 表达式与结果文字 -->
+    <dimen name="expression_text_size">20sp</dimen>
+    <dimen name="result_text_size">46sp</dimen>
+</resources>

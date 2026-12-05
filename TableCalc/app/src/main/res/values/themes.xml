@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- 应用主题：浅色 Material 3，无 ActionBar，纯白背景 -->
+    <style name="Base.Theme.TableCalc" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/calc_accent</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/calc_accent</item>
+        <item name="android:windowBackground">@color/calc_screen</item>
+        <!-- 沉浸式状态栏：透明底 + 深色图标 -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@color/white</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">true</item>
+    </style>
+
+    <style name="Theme.TableCalc" parent="Base.Theme.TableCalc" />
+
+    <!--
+        圆键通用样式。
+        注意：按键放在 TableRow 里，TableRow 自身的测量逻辑不会读取子 View 的
+        layout_width / layout_height，所以这里改用 minWidth / minHeight 来定义
+        按键的尺寸——TableRow 会按 min 尺寸为每一列计算宽度，再通过
+        stretchColumns 把富余宽度平分给 4 列，从而得到等宽的正圆按键。
+    -->
+    <style name="Widget_TableCalc_Key">
+        <item name="android:minWidth">@dimen/key_min_size</item>
+        <item name="android:minHeight">@dimen/key_min_size</item>
+        <item name="android:layout_marginStart">@dimen/key_margin</item>
+        <item name="android:layout_marginEnd">@dimen/key_margin</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textSize">@dimen/key_text_size</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:background">@drawable/bg_key_gray</item>
+    </style>
+</resources>
