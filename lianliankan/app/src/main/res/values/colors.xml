@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    配色体系（浅色）
+    主色暖橙 = 水果感；文字深棕；页面米白；
+    棋盘区用轻微暖色底，让白色方块能"浮"起来。
+    深色模式见 values-night/colors.xml
+-->
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- 品牌主色 -->
+    <color name="brand_primary">#F5761A</color>
+    <color name="brand_primary_dark">#D95F09</color>
+    <color name="brand_primary_soft">#FFF3E4</color>
+
+    <!-- 文字 -->
+    <color name="text_primary">#33251B</color>
+    <color name="text_secondary">#8C7B6D</color>
+    <color name="text_on_brand">#FFFFFFFF</color>
+
+    <!-- 页面与卡片 -->
+    <color name="page_bg">#FFFBF6F0</color>
+    <color name="panel_bg">#FFFFFFFF</color>
+    <color name="panel_divider">#1A000000</color>
+
+    <!-- 棋盘 -->
+    <color name="board_bg">#FFFDF2E6</color>
+    <color name="tile_bg">#FFFFFFFF</color>
+    <color name="tile_border">#1A000000</color>
+    <color name="tile_shadow">#1F000000</color>
+
+    <!-- 状态反馈 -->
+    <color name="ring_select">#FFF5761A</color>
+    <color name="ring_hint">#FF2E8BE6</color>
+    <color name="link_line">#FFEF3E3E</color>
+    <color name="time_normal">#FFF5761A</color>
+    <color name="time_urgent">#FFE0583C</color>
+</resources>

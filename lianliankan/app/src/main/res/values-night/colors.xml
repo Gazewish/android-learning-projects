@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 深色模式配色：背景压暗，卡片改成深灰，文字提亮，主色略微提亮保证对比度 -->
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="brand_primary">#FF9A4D</color>
+    <color name="brand_primary_dark">#E07A2E</color>
+    <color name="brand_primary_soft">#FF3A2A1C</color>
+
+    <color name="text_primary">#F2EAE2</color>
+    <color name="text_secondary">#A6968A</color>
+    <color name="text_on_brand">#FF1A1208</color>
+
+    <color name="page_bg">#FF17120D</color>
+    <color name="panel_bg">#FF221B14</color>
+    <color name="panel_divider">#1FFFFFFF</color>
+
+    <color name="board_bg">#FF241C14</color>
+    <color name="tile_bg">#FF3A2D21</color>
+    <color name="tile_border">#26FFFFFF</color>
+    <color name="tile_shadow">#4D000000</color>
+
+    <color name="ring_select">#FFFF9A4D</color>
+    <color name="ring_hint">#FF5FA8F5</color>
+    <color name="link_line">#FFFF6B6B</color>
+    <color name="time_normal">#FFFF9A4D</color>
+    <color name="time_urgent">#FFFF7A5C</color>
+</resources>

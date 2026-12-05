@@ -1,0 +1,13 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!--
+        API 23 及以上需要单独声明 windowLightStatusBar（深色/浅色图标）。
+        这里保持和 Base 主题一致的配色，不再强制透明状态栏，
+        避免顶栏品牌色在状态栏下方断开。
+    -->
+    <style name="Theme.Lianliankan1" parent="Base.Theme.Lianliankan1">
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">?attr/colorPrimary</item>
+        <item name="android:navigationBarColor">@color/page_bg</item>
+    </style>
+</resources>

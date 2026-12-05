@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- 应用主题：统一 Material3 配色，状态栏跟随主色 -->
+    <style name="Base.Theme.Lianliankan1" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/brand_primary</item>
+        <item name="colorOnPrimary">@color/text_on_brand</item>
+        <item name="colorPrimaryContainer">@color/brand_primary_soft</item>
+        <item name="colorOnPrimaryContainer">@color/text_primary</item>
+        <item name="android:colorBackground">@color/page_bg</item>
+        <item name="colorSurface">@color/panel_bg</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="android:statusBarColor">@color/brand_primary_dark</item>
+        <item name="android:navigationBarColor">@color/page_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Theme.Lianliankan1" parent="Base.Theme.Lianliankan1" />
+
+    <!-- 顶栏标题：居中、加粗、略大 -->
+    <style name="TextAppearance.ToolbarTitle" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:textSize">19sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.04</item>
+        <item name="android:textColor">@color/text_on_brand</item>
+    </style>
+
+    <!-- 底部操作按钮：圆角浅底 + 主色描边 + 左侧图标 -->
+    <style name="Widget.Game.ActionButton" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/brand_primary</item>
+        <item name="backgroundTint">@color/panel_bg</item>
+        <item name="strokeColor">@color/brand_primary</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:minHeight">46dp</item>
+        <item name="iconGravity">textStart</item>
+        <item name="iconPadding">6dp</item>
+        <item name="iconTint">@color/brand_primary</item>
+        <item name="iconSize">18dp</item>
+    </style>
+
+</resources>
