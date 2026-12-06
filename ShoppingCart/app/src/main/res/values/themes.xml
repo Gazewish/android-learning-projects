@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.ShoppingCart" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">#FF6B35</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="android:statusBarColor">#FFF5EE</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>
