@@ -1,0 +1,15 @@
+<resources>
+    <color name="mc_bg">#F3F6FB</color>
+    <color name="mc_card_bg">#FFFFFF</color>
+    <color name="mc_card_stroke">#E2E8F0</color>
+    <color name="mc_primary">#2563EB</color>
+    <color name="mc_primary_soft">#DBEAFE</color>
+    <color name="mc_teal">#0D9488</color>
+    <color name="mc_teal_soft">#CCFBF1</color>
+    <color name="mc_text_primary">#0F172A</color>
+    <color name="mc_text_secondary">#475569</color>
+    <color name="mc_text_muted">#94A3B8</color>
+    <color name="mc_uri_bg">#0F172A</color>
+    <color name="mc_uri_accent">#38BDF8</color>
+    <color name="mc_uri_text">#E2E8F0</color>
+</resources>
