@@ -1,0 +1,11 @@
+<resources>
+    <style name="Theme.Message" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">#6346C4</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="android:windowBackground">#E8ECFF</item>
+        <item name="android:windowDisablePreview">true</item>
+        <item name="android:statusBarColor">#E8ECFF</item>
+        <item name="android:navigationBarColor">#FBF9FF</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

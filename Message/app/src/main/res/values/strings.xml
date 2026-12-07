@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">留言交互</string>
+    <string name="title_view_message">留言查看</string>
+    <string name="subtitle_view_message">INTENT MESSAGE · 双向通信信箱</string>
+    <string name="title_write_message">写留言</string>
+    <string name="badge_editing">编辑模式</string>
+    <string name="default_message">你好</string>
+    <string name="message_received_format">收到留言：%s</string>
+    <string name="current_message_tip_format">当前留言：%s</string>
+    <string name="status_initial">已就绪</string>
+    <string name="status_synced">已回传同步</string>
+    <string name="source_initial">初始默认</string>
+    <string name="source_returned">来自写留言页</string>
+    <string name="meta_initial_format">字数：%d 字 · 等待新留言</string>
+    <string name="meta_returned_format">字数：%d 字 · RESULT_OK 回传成功</string>
+    <string name="btn_go_write">去写留言</string>
+    <string name="btn_send_message">发送留言</string>
+    <string name="btn_cancel">取消返回</string>
+    <string name="hint_write_message">写下你想传递的一句话…</string>
+    <string name="err_empty_message">留言内容不能为空，请输入后再发送</string>
+</resources>
