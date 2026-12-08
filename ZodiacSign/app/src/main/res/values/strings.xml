@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">星座查询</string>
+    <string name="title_zodiac">星座查询</string>
+    <string name="subtitle_zodiac">CELESTIAL ZODIAC · 十二星宫</string>
+    <string name="badge_ephemeris">公历星历</string>
+    <string name="card_input_title">输入出生日期</string>
+    <string name="card_input_sub">月 1–12 · 日 1–31</string>
+    <string name="hint_month">1-12</string>
+    <string name="hint_day">1-31</string>
+    <string name="label_month">月</string>
+    <string name="label_day">日</string>
+    <string name="quick_pick_label">快捷示例</string>
+    <string name="btn_query">查询星座</string>
+    <string name="result_prefix">你的星座是：%s</string>
+    <string name="placeholder_title">等待开启星盘档案</string>
+    <string name="placeholder_desc">输入公历出生月份与日期，点击上方按钮即可解锁专属星座属性、守护星与性格关键词</string>
+    <string name="err_empty_input">请输入月份和日期</string>
+    <string name="err_invalid_number">请输入有效的数字</string>
+    <string name="err_invalid_month">月份必须在 1 到 12 之间</string>
+</resources>

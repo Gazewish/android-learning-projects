@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="44dp"
+    android:height="44dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Subtle constellation lines -->
+    <path
+        android:pathData="M10,32 L18,18 L30,22 L38,11 M18,18 L24,36 L30,22"
+        android:strokeWidth="1.8"
+        android:strokeColor="#66E7C47D"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Glowing stars -->
+    <path
+        android:fillColor="#F5D38C"
+        android:pathData="M18,14 L19.2,16.8 L22,18 L19.2,19.2 L18,22 L16.8,19.2 L14,18 L16.8,16.8 Z" />
+    <path
+        android:fillColor="#C4B5FD"
+        android:pathData="M38,7.5 L39,10 L41.5,11 L39,12 L38,14.5 L37,12 L34.5,11 L37,10 Z" />
+    <path
+        android:fillColor="#F5D38C"
+        android:pathData="M30,19.5 A2.5,2.5 0 1,1 29.99,19.5 Z" />
+    <path
+        android:fillColor="#A78BFA"
+        android:pathData="M10,29.5 A2.5,2.5 0 1,1 9.99,29.5 Z" />
+    <path
+        android:fillColor="#E2E8F0"
+        android:pathData="M24,34 A2,2 0 1,1 23.99,34 Z" />
+</vector>

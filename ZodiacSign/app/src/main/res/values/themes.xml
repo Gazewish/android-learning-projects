@@ -1,0 +1,11 @@
+<resources>
+    <style name="Theme.ZodiacSign" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">#7C5CFA</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="android:windowBackground">#0A0F24</item>
+        <item name="android:windowDisablePreview">true</item>
+        <item name="android:statusBarColor">#0A0F24</item>
+        <item name="android:navigationBarColor">#1D1638</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
