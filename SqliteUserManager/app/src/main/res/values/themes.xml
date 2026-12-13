@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SqliteUser" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">#0D9488</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="android:windowBackground">#ECF8F3</item>
+        <item name="android:statusBarColor">#ECF8F3</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>
