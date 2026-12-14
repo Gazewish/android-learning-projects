@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="btn_get_code">获取验证码</string>
+    <string name="btn_get_again">重新获取</string>
+    <string name="btn_countdown">%1$d 秒后重发</string>
+    <string name="badge_counting">计时中 %1$ds</string>
+    <string name="service_running_fmt">运行中 · 剩余 %1$d 秒</string>
+    <string name="sms_detail_template">接收号码：%1$s · 本地模拟下发</string>
+</resources>

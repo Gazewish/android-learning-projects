@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="emerald_primary">#0F766E</color>
+    <color name="emerald_bright">#0D9488</color>
+    <color name="emerald_dark">#115E59</color>
+    <color name="emerald_soft">#E6F7F5</color>
+    <color name="amber_accent">#D97706</color>
+    <color name="amber_dark">#B45309</color>
+    <color name="page_bg">#F2F6F5</color>
+    <color name="text_main">#132220</color>
+    <color name="text_sub">#526663</color>
+    <color name="text_hint">#94A5A1</color>
+    <color name="divider">#D5E0DD</color>
+    <color name="success_text">#15803D</color>
+    <color name="error_text">#DC2626</color>
+</resources>
