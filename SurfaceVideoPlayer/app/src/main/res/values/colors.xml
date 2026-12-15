@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="theater_bg">#0A0C10</color>
+    <color name="amber_accent">#F59E0B</color>
+    <color name="amber_bright">#FBBF24</color>
+    <color name="slate_muted">#B0B8C5</color>
+</resources>

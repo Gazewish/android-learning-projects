@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.VideoPlayer" parent="Theme.AppCompat.NoActionBar">
+        <item name="colorPrimary">@color/amber_accent</item>
+        <item name="colorPrimaryDark">@color/theater_bg</item>
+        <item name="colorAccent">@color/amber_bright</item>
+        <item name="colorControlActivated">@color/amber_accent</item>
+        <item name="colorControlHighlight">#33F59E0B</item>
+        <item name="android:windowBackground">@color/theater_bg</item>
+        <item name="android:statusBarColor">@color/theater_bg</item>
+        <item name="android:navigationBarColor">@color/theater_bg</item>
+    </style>
+</resources>
