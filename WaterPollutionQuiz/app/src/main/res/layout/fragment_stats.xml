@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_page"
+    android:padding="14dp"
+    android:clipToPadding="false">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- 各题型统计明细卡片 -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardBackgroundColor="@color/white"
+            app:cardCornerRadius="14dp"
+            app:cardElevation="2dp"
+            app:strokeColor="@color/divider_color"
+            app:strokeWidth="1dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="全卷五大题复习统计（共 229 题）"
+                    android:textColor="@color/text_primary"
+                    android:textSize="16.5sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tv_stats_detail"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:lineSpacingExtra="6dp"
+                    android:text="统计加载中..."
+                    android:textColor="@color/text_secondary"
+                    android:textSize="14sp" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_reset_progress"
+                    style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="42dp"
+                    android:layout_marginTop="14dp"
+                    android:insetTop="0dp"
+                    android:insetBottom="0dp"
+                    android:text="重置全部刷题进度与错题记录"
+                    android:textColor="@color/wrong_red"
+                    android:textSize="13sp"
+                    app:cornerRadius="10dp"
+                    app:strokeColor="@color/wrong_border" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- 期末计算题高频必考公式速查卡 -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:layout_marginBottom="10dp"
+            app:cardBackgroundColor="@color/white"
+            app:cardCornerRadius="14dp"
+            app:cardElevation="2dp"
+            app:strokeColor="@color/ocean_primary_border"
+            app:strokeWidth="1dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_badge_blue"
+                    android:paddingStart="8dp"
+                    android:paddingEnd="8dp"
+                    android:paddingTop="3dp"
+                    android:paddingBottom="3dp"
+                    android:text="考前锦囊"
+                    android:textColor="@color/ocean_primary_dark"
+                    android:textSize="11.5sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="《水污染控制工程》必考公式速查表"
+                    android:textColor="@color/text_primary"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:lineSpacingExtra="5dp"
+                    android:text="1. 污泥体积指数：\n   SVI (mL/g) = SV(mL/L) / MLSS(g/L) = SV(%)×10 / MLSS(g/L)\n\n2. 回流污泥浓度与最小回流比：\n   Xr ≈ 1000 / SVI (g/L)，  R = X / (Xr - X) = SV / (1 - SV)\n\n3. 污泥负荷率（食微比）：\n   Fw = (Q · S₀) / (V · X)   [kgBOD₅/(kgMLSS·d)]\n\n4. 每日剩余污泥量与污泥龄：\n   ΔXv = a · Q(S₀ - Sₑ) - b · V · Xv\n   θc = (V · Xv) / ΔXv  ⇔  1/θc = a · Nr - b\n\n5. 活性污泥每日总需氧量：\n   O₂ = A · Q(S₀ - Sₑ) + B · V · Xv\n   或 O₂ = Q(S₀ - Sₑ) / 0.68 - 1.42 · ΔXv\n\n6. 污泥浓缩/脱水体积关系：\n   V₁ / V₂ = (100% - P₂) / (100% - P₁)\n\n7. 石灰-苏打软化药剂摩尔投量：\n   [石灰] = [CO₂] + Hc + [Mg²⁺] + e，  [Na₂CO₃] = Hnc + e\n\n8. 加压溶气气浮回流水量：\n   ΔC = Cs · (f·P - 1)，  Qr = (A/S) · S / ΔC"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="13.2sp" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+    </LinearLayout>
+</ScrollView>
