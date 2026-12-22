@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>Tomcat UserJsonServer 测试首页</title>
+  <style>
+    body { font-family: "Microsoft YaHei", sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; color: #222; }
+    h1 { color: #3f3d8f; }
+    .card { border: 1px solid #d9dce6; border-radius: 8px; padding: 16px; margin: 14px 0; background: #f8f9fc; }
+    code { background: #eceff7; padding: 2px 6px; border-radius: 4px; }
+    a { color: #2b57d0; text-decoration: none; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h1>Apache Tomcat 10.1 - UserJsonServer 运行中</h1>
+  <p>本服务为《移动应用开发》实验二（JSON 数据交换）提供标准 Servlet JSON 接口。</p>
+  <div class="card">
+    <h3>可用 JSON 接口</h3>
+    <ul>
+      <li>测试接口：<a href="test">GET /UserJsonServer/test</a></li>
+      <li>登录接口：<a href="login?username=tan&password=123456">POST/GET /UserJsonServer/login</a></li>
+      <li>注册接口：<code>POST /UserJsonServer/register</code></li>
+    </ul>
+  </div>
+</body>
+</html>
